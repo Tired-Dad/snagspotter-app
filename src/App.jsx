@@ -142,8 +142,8 @@ function ReportModal({ open, onClose, onSubmit }) {
           <button onClick={onClose} style={{ color: COLORS.inkFaint }}><X size={20} /></button>
         </div>
 
-        <label className="block text-xs font-semibold mb-1.5" style={{ color: COLORS.inkFaint, fontFamily: "'Inter', sans-serif" }}>WHICH BUNNINGS?</label>
-        <input value={store} onChange={(e) => setStore(e.target.value)} placeholder="e.g. Bunnings Chullora"
+        <label className="block text-xs font-semibold mb-1.5" style={{ color: COLORS.inkFaint, fontFamily: "'Inter', sans-serif" }}>WHERE'S THE SIZZLE?</label>
+        <input value={store} onChange={(e) => setStore(e.target.value)} placeholder="e.g. Bunnings Chullora, Coles carpark, local school fete"
           className="w-full px-3 py-2.5 rounded-md mb-3 outline-none text-sm"
           style={{ background: COLORS.chalk, border: `1.5px solid ${COLORS.inkFaint}44`, color: COLORS.ink, fontFamily: "'Inter', sans-serif" }} />
 
@@ -266,7 +266,7 @@ export default function App() {
           </div>
         </div>
         <p style={{ color: COLORS.inkFaint, fontFamily: "'Inter', sans-serif" }} className="text-sm">
-          Community-reported snags near you. No onion, no worries.
+          Community-reported snags near you — Bunnings, Coles, servos, wherever. No onion, no worries.
         </p>
       </div>
 
